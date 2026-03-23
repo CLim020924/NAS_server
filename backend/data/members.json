@@ -1,0 +1,91 @@
+[
+  {
+    "id": "admin",
+    "password": "1234567890",
+    "Masters": true,
+    "Managers": true,
+    "disabled": false,
+    "isOnline": true
+  },
+  {
+    "id": "dntdlzz",
+    "password": "001004asAS@",
+    "Masters": false,
+    "Managers": false,
+    "disabled": false,
+    "isOnline": false,
+    "rootPath": "/USERS/dntdlzz",
+    "globalAccess": false,
+    "role": "USER"
+  },
+  {
+    "id": "123",
+    "password": "123",
+    "Masters": false,
+    "Managers": true,
+    "disabled": false,
+    "isOnline": false,
+    "rootPath": "/USERS/123",
+    "globalAccess": false,
+    "role": "MANAGER"
+  },
+  {
+    "id": "cksdud",
+    "password": "1242",
+    "date": "2026-03-21",
+    "Masters": false,
+    "Managers": false,
+    "globalAccess": true,
+    "role": "USER",
+    "rootPath": "/"
+  },
+  {
+    "id": "rnrnrn",
+    "password": "999",
+    "date": "2026-03-22",
+    "Masters": false,
+    "Managers": false,
+    "globalAccess": false,
+    "role": "USER",
+    "rootPath": "/rnrnrn"
+  },
+  {
+    "id": "korea101",
+    "password": "korea0778",
+    "date": "2026-03-23",
+    "Masters": false,
+    "Managers": false,
+    "globalAccess": false,
+    "role": "USER",
+    "rootPath": "/korea101"
+  },
+  {
+    "id": "dltjddyd",
+    "password": "q15411541",
+    "date": "2026-03-23",
+    "Masters": false,
+    "Managers": false,
+    "globalAccess": false,
+    "role": "USER",
+    "rootPath": "/dltjddyd"
+  },
+  {
+    "id": "123123",
+    "password": "123",
+    "date": "2026-03-23",
+    "Masters": false,
+    "Managers": false,
+    "globalAccess": false,
+    "role": "USER",
+    "rootPath": "/123123"
+  },
+  {
+    "id": "korea102",
+    "password": "korea0778",
+    "date": "2026-03-23",
+    "Masters": false,
+    "Managers": false,
+    "globalAccess": false,
+    "role": "USER"
+  }
+]
